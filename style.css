@@ -1,0 +1,183 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, 'Segoe UI', 'Roboto', sans-serif;
+  background: #f0f4f8;
+  padding: 2rem;
+  color: #1e2a3e;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 0.25rem;
+  color: #0f3b5c;
+}
+
+.sub {
+  color: #2c5a7a;
+  margin-bottom: 1.5rem;
+  border-left: 4px solid #ff8c42;
+  padding-left: 0.75rem;
+}
+
+.card {
+  background: white;
+  border-radius: 20px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+  border: 1px solid #e2e8f0;
+}
+
+h2 {
+  font-size: 1.4rem;
+  margin-bottom: 1rem;
+  color: #1e4663;
+}
+
+.form-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 0.5rem;
+}
+
+input {
+  flex: 1;
+  padding: 0.75rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  font-size: 1rem;
+  outline: none;
+  transition: 0.2s;
+}
+
+input:focus {
+  border-color: #ff8c42;
+  box-shadow: 0 0 0 2px rgba(255,140,66,0.2);
+}
+
+button {
+  background: #ff8c42;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.2rem;
+  border-radius: 40px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+  font-size: 0.9rem;
+}
+
+button:hover {
+  background: #e06c1e;
+  transform: scale(0.97);
+}
+
+.action-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin: 1rem 0;
+}
+
+.action-buttons button {
+  background: #2c5a7a;
+}
+
+.action-buttons button:hover {
+  background: #1e405b;
+}
+
+#clearAllBtn {
+  background: #b91c1c;
+}
+#clearAllBtn:hover {
+  background: #991b1b;
+}
+
+.student-item {
+  background: #f8fafc;
+  border-radius: 16px;
+  padding: 1rem;
+  margin-bottom: 0.75rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  border-left: 5px solid #ff8c42;
+}
+
+.student-info {
+  flex: 3;
+}
+.student-name {
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+.student-marks {
+  font-size: 0.85rem;
+  color: #2d4a6e;
+  margin-top: 4px;
+}
+.student-avg {
+  font-weight: 600;
+  background: #e9f0f9;
+  padding: 0.2rem 0.6rem;
+  border-radius: 40px;
+  font-size: 0.85rem;
+}
+.student-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+.student-actions button {
+  padding: 0.4rem 0.9rem;
+  font-size: 0.75rem;
+  background: #e2e8f0;
+  color: #1e4663;
+}
+.student-actions button:hover {
+  background: #cbd5e1;
+}
+.result-area {
+  background: #f1f5f9;
+  border-radius: 16px;
+  padding: 1rem;
+  margin-top: 1rem;
+  font-family: monospace;
+  white-space: pre-wrap;
+  font-size: 0.9rem;
+}
+.placeholder {
+  color: #6c8eae;
+  font-style: italic;
+}
+code {
+  background: #eef2f6;
+  padding: 0.2rem 0.4rem;
+  border-radius: 8px;
+  display: inline-block;
+  margin: 0.2rem 0;
+}
+.console-info code {
+  display: block;
+  margin: 0.5rem 0;
+  background: #1e2a3e;
+  color: #e2e8f0;
+  padding: 0.5rem;
+}
+@media (max-width: 640px) {
+  body { padding: 1rem; }
+  .student-item { flex-direction: column; align-items: flex-start; gap: 0.5rem; }
+  .student-actions { align-self: flex-end; }
+}

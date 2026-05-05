@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Manager | Marks & Averages</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>📚 Student Manager</h1>
+    <p class="sub">Store student marks, calculate averages (arrays + objects)</p>
+
+    <!-- Add student form -->
+    <div class="card">
+      <h2>➕ Add New Student</h2>
+      <div class="form-row">
+        <input type="text" id="studentName" placeholder="Student name (e.g., John Doe)" autocomplete="off">
+        <input type="text" id="studentMarks" placeholder="Marks (comma separated, e.g., 85,92,78)">
+        <button id="addBtn">Add Student</button>
+      </div>
+      <small>✔️ Marks will be stored as an array of numbers.</small>
+    </div>
+
+    <!-- Student list & actions -->
+    <div class="card">
+      <h2>📋 Student List</h2>
+      <div id="studentListContainer">
+        <p class="placeholder">No students added yet. Use the form above.</p>
+      </div>
+      <div class="action-buttons">
+        <button id="calcClassAvgBtn">📊 Calculate Class Average</button>
+        <button id="showAllAveragesBtn">🎓 Show All Student Averages</button>
+        <button id="clearAllBtn">🗑️ Clear All Students</button>
+      </div>
+      <div id="resultArea" class="result-area"></div>
+    </div>
+
+    <!-- Console info -->
+    <div class="card console-info">
+      <h3>🖥️ Console functions available</h3>
+      <p>Open browser console (F12) and try:</p>
+      <code>
+        getStudents() → array of all student objects<br>
+        addStudentObject(name, marksArray)<br>
+        getStudentAverage(studentId)<br>
+        classAverage()<br>
+        getTopPerformer()
+      </code>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
